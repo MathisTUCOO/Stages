@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mes stages</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef1f4;--card:#fff;--ink:#12263a;--mut:#5f7183;--bd:#d9e0e7;--ac:#0b7f72;--acs:#d6f0eb;--onac:#fff;--wa:#b26a00;--was:#fdeccb;--ko:#b93815;--kos:#fbdcd2;--no:#8593a1;--nos:#e3e8ed;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1923;--card:#16263a;--ink:#e6edf3;--mut:#93a5b6;--bd:#294058;--ac:#3dc2b0;--acs:#14403e;--onac:#06211e;--wa:#f0b64f;--was:#3d2f12;--ko:#ff9a78;--kos:#40211a;--no:#7d8d9c;--nos:#223446;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1923;--card:#16263a;--ink:#e6edf3;--mut:#93a5b6;--bd:#294058;--ac:#3dc2b0;--acs:#14403e;--onac:#06211e;--wa:#f0b64f;--was:#3d2f12;--ko:#ff9a78;--kos:#40211a;--no:#7d8d9c;--nos:#223446;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 16px 48px}
+h1{font:700 clamp(28px,5vw,40px)/1.1 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.02em;margin:0 0 6px}
+.sub{color:var(--mut);margin:0 0 22px}
+.bar{display:flex;height:16px;border-radius:99px;overflow:hidden;background:var(--nos);gap:2px}
+.seg{flex:0 1 0;min-width:0;transition:flex-grow .9s cubic-bezier(.2,.8,.2,1)}
+.s-ok{background:var(--ac)}.s-wa{background:var(--wa)}.s-ko{background:var(--ko)}.s-no{background:var(--no)}
+.lg{display:flex;flex-wrap:wrap;gap:6px 22px;margin:12px 0 24px;color:var(--mut)}
+.lg b{color:var(--ink);font-size:18px;margin-right:4px;font-variant-numeric:tabular-nums}
+.d{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.tools input[type=search]{flex:1 1 200px}
+input,select,button{font:inherit;color:var(--ink)}
+input,select{background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:8px 10px;width:100%}
+input:focus-visible,select:focus-visible,button:focus-visible{outline:2px solid var(--ac);outline-offset:1px}
+button{background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:8px 13px;cursor:pointer;transition:transform .12s,border-color .15s}
+button:hover{border-color:var(--ac)}button:active{transform:scale(.96)}
+.tools select{width:auto}
+.pri{background:var(--ac);border-color:var(--ac);color:var(--onac);font-weight:600}
+body.locked .ed{display:none!important}
+.tw{overflow-x:auto;background:var(--card);border:1px solid var(--bd);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:900px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--bd);white-space:nowrap}
+th{font-size:13px;font-weight:600;color:var(--mut)}
+tr:last-child td{border-bottom:0}
+a{color:var(--ac);text-decoration:none}a:hover{text-decoration:underline}
+.pill{display:inline-block;padding:2px 10px;border-radius:99px;font-size:13px;font-weight:600;transition:background .3s,color .3s}
+.p-Oui,.p-ok{background:var(--acs);color:var(--ac)}.p-Non{background:var(--nos);color:var(--mut)}
+.p-att{background:var(--was);color:var(--wa)}.p-ref{background:var(--kos);color:var(--ko)}
+td select{width:auto;padding:3px 6px;font-size:13px;border-radius:99px}
+.act{display:flex;gap:6px}.act button{padding:3px 9px;font-size:13px}
+.empty{padding:34px 16px;text-align:center;color:var(--mut)}
+.rin{animation:rin .5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rin{from{opacity:0;transform:translateY(8px)}}
+.flash td{animation:fl 1.4s ease-out}
+@keyframes fl{from{background:var(--acs)}}
+tr.out td{opacity:0;transition:opacity .2s}
+dialog{border:1px solid var(--bd);border-radius:14px;background:var(--card);color:var(--ink);padding:22px;width:min(520px,94vw)}
+dialog[open]{animation:pop .24s cubic-bezier(.2,.8,.2,1)}
+dialog::backdrop{background:rgba(8,16,24,.5)}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.97)}}
+dialog h2{margin:0 0 12px;font:700 20px "Bricolage Grotesque",system-ui,sans-serif}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.g label{display:block;font-size:13px;color:var(--mut)}.g .f{grid-column:1/-1}
+.ft{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}
+.err{color:var(--ko);min-height:20px;margin:6px 0 0;font-size:14px}
+.note{color:var(--mut);font-size:13px;margin-top:14px}
+.pub{display:flex;flex-wrap:wrap;align-items:center;gap:10px;background:var(--was);color:var(--wa);border-radius:10px;padding:10px 14px;margin-bottom:12px;font-weight:600;animation:pop .24s}
+.pub[hidden],.toast[hidden]{display:none}
+.toast{position:fixed;left:0;right:0;margin:0 auto;width:max-content;max-width:90vw;bottom:calc(20px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;z-index:5;animation:pop .24s}
+.toast.bad{background:var(--ko);color:#fff}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body class="locked">
+<div class="wrap">
+  <h1>Mes demandes de stage</h1>
+  <p class="sub"><span id="n-all">0</span> entreprises contactées à Pau et alentours.</p>
+  <div class="bar" aria-hidden="true"><div class="seg s-ok" id="s-ok"></div><div class="seg s-wa" id="s-wa"></div><div class="seg s-ko" id="s-ko"></div><div class="seg s-no" id="s-no"></div></div>
+  <div class="lg">
+    <span><i class="d s-ok"></i><b id="n-ok">0</b>acceptées</span>
+    <span><i class="d s-wa"></i><b id="n-wa">0</b>en attente de réponse</span>
+    <span><i class="d s-ko"></i><b id="n-ko">0</b>refus</span>
+    <span><i class="d s-no"></i><b id="n-no">0</b>pas encore envoyées</span>
+  </div>
+  <div class="tools">
+    <input type="search" id="q" placeholder="Rechercher une entreprise ou un mail" aria-label="Rechercher">
+    <select id="fd" aria-label="Filtrer par décision"><option value="">Toutes les décisions</option><option>En attente</option><option>Accepté</option><option>Refus</option></select>
+    <button class="pri ed" id="add">Ajouter une demande</button>
+    <button class="ed" id="csv">Exporter en CSV</button>
+    <button class="ed" id="json">Sauvegarder (JSON)</button>
+    <button class="ed" id="imp">Importer</button>
+    <button id="lock">Se connecter pour modifier</button>
+    <input type="file" id="file" accept=".json" hidden>
+  </div>
+  <div class="pub" id="pub" hidden><span>Tu as des modifications pas encore publiées.</span><button class="pri" id="publish">Publier sur GitHub</button><button id="revert">Annuler les modifications</button></div>
+  <div class="tw"><table>
+    <thead><tr><th>Entreprise</th><th>Demande</th><th>1er envoi</th><th>2nd envoi</th><th>Décision</th><th>Trajet</th><th>Mail</th><th class="ed"></th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table><div class="empty" id="empty" hidden></div></div>
+  <p class="note">Cette page est publique en lecture. Seul le propriétaire du dépôt, connecté avec son token, peut la modifier.</p>
+<div class="toast" id="toast" hidden role="status"></div>
+</div>
+
+<dialog id="dlg">
+  <h2 id="dt">Nouvelle demande</h2>
+  <div class="g">
+    <div class="f"><label>Entreprise<input id="f-company"></label></div>
+    <div class="f"><label>Lien de l’offre ou du site<input id="f-link" placeholder="https://…"></label></div>
+    <div><label>Demande envoyée<select id="f-asked"><option>Oui</option><option>Non</option></select></label></div>
+    <div><label>Décision<select id="f-decision"><option>En attente</option><option>Accepté</option><option>Refus</option></select></label></div>
+    <div><label>1er envoi<input type="date" id="f-first"></label></div>
+    <div><label>2nd envoi (relance)<input type="date" id="f-second"></label></div>
+    <div><label>Trajet depuis l’appartement<input id="f-travel" placeholder="ex. 5 min"></label></div>
+    <div><label>Mail<input id="f-mail" type="email" placeholder="contact@…"></label></div>
+  </div>
+  <div class="ft"><button id="cancel">Annuler</button><button class="pri" id="save">Enregistrer</button></div>
+</dialog>
+
+<dialog id="pdlg">
+  <h2>Se connecter à GitHub</h2>
+  <p style="margin:0 0 12px;color:var(--mut)">Colle un token qui a le droit d’écrire dans ton dépôt. Il reste uniquement dans ce navigateur.</p>
+  <div class="g"><div class="f"><label>Dépôt (utilisateur/depot)<input id="gr"></label></div><div class="f"><label>Token GitHub<input type="password" id="gt" autocomplete="off"></label></div></div>
+  <p class="err" id="pe"></p>
+  <div class="ft"><button id="pcancel">Annuler</button><button class="pri" id="pok">Se connecter</button></div>
+</dialog>
+
+<script>
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=d=>d?d.split('-').reverse().join('/'):'—';
+const today=()=>new Date().toISOString().slice(0,10);
+const dcls=d=>d==='Accepté'?'p-ok':d==='Refus'?'p-ref':'p-att';
+const DK='stages_draft',GK='stages_gh';
+function conn(){try{return JSON.parse(localStorage.getItem(GK))}catch(e){return null}}
+function guessRepo(){const h=location.hostname,p=location.pathname.split('/')[1];return h.endsWith('.github.io')?h.split('.')[0]+'/'+(p||h):''}
+let data=[],dirty=false,editId=null,flashId=null,firstRender=true,locked=!(conn()&&conn().t);
+function save(){dirty=true;try{localStorage.setItem(DK,JSON.stringify(data))}catch(e){}showPub()}
+function showPub(){$('pub').hidden=!(dirty&&!locked)}
+const norm=d=>d.map((r,i)=>({id:'s'+i,...r}));
+async function fetchOnline(){try{const r=await fetch('stages.json?'+Date.now());if(r.ok){const d=await r.json();if(Array.isArray(d))return norm(d)}}catch(e){}return[]}
+async function init(){
+  let draft=null;try{draft=JSON.parse(localStorage.getItem(DK))}catch(e){}
+  if(!locked&&Array.isArray(draft)){data=draft;dirty=true}else data=await fetchOnline();
+  applyLock();
+}
+function toast(m,bad){const x=$('toast');x.textContent=m;x.className='toast'+(bad?' bad':'');x.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>x.hidden=true,7000)}
+
+function countTo(el,n){
+  const from=+el.textContent||0;
+  if(RM||from===n){el.textContent=n;return}
+  const t0=performance.now();
+  (function f(t){const p=Math.min(1,(t-t0)/600);el.textContent=Math.round(from+(n-from)*p);if(p<1)requestAnimationFrame(f)})(t0);
+}
+
+function render(){
+  const q=$('q').value.toLowerCase(),fd=$('fd').value;
+  const list=data.filter(r=>(!fd||r.decision===fd)&&(!q||((r.company||'')+' '+(r.mail||'')+' '+(r.link||'')).toLowerCase().includes(q)));
+  $('rows').innerHTML=list.map((r,i)=>`<tr data-id="${esc(r.id)}" class="${firstRender?'rin':''}${r.id===flashId?' flash':''}"${firstRender?` style="animation-delay:${Math.min(i,12)*45}ms"`:''}>
+    <td><b>${/^https?:\/\//.test(r.link||'')?`<a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.company)}</a>`:esc(r.company)}</b></td>
+    <td><span class="pill p-${r.asked==='Oui'?'Oui':'Non'}">${esc(r.asked)}</span></td>
+    <td>${fmt(r.first)}</td>
+    <td>${fmt(r.second)}${r.asked==='Oui'&&!r.second&&r.decision==='En attente'?` <button class="ed" data-a="rel" data-id="${esc(r.id)}">Relancer</button>`:''}</td>
+    <td>${locked?`<span class="pill ${dcls(r.decision)}">${esc(r.decision)}</span>`:`<select class="pill ${dcls(r.decision)}" data-a="dec" data-id="${esc(r.id)}" aria-label="Décision">${['En attente','Accepté','Refus'].map(o=>`<option${o===r.decision?' selected':''}>${o}</option>`).join('')}</select>`}</td>
+    <td>${esc(r.travel)||'—'}</td>
+    <td>${r.mail?`<a href="mailto:${esc(r.mail)}">${esc(r.mail)}</a>`:'—'}</td>
+    <td class="ed"><div class="act"><button data-a="edit" data-id="${esc(r.id)}">Modifier</button><button data-a="del" data-id="${esc(r.id)}">Supprimer</button></div></td></tr>`).join('');
+  if(list.length)firstRender=false;
+  flashId=null;
+  $('empty').hidden=list.length>0;
+  $('empty').textContent=data.length?'Aucune demande ne correspond à ta recherche.':locked?'Aucune demande publiée pour le moment.':'Ajoute ta première demande ou importe ton fichier stages.json, puis publie.';
+  const c={ok:0,wa:0,ko:0,no:0};
+  data.forEach(r=>{if(r.decision==='Accepté')c.ok++;else if(r.decision==='Refus')c.ko++;else if(r.asked==='Oui')c.wa++;else c.no++});
+  for(const k in c){$('s-'+k).style.flexGrow=c[k];countTo($('n-'+k),c[k])}
+  countTo($('n-all'),data.length);
+}
+
+function applyLock(){
+  document.body.classList.toggle('locked',locked);
+  $('lock').textContent=locked?'Se connecter pour modifier':'Se déconnecter';
+  showPub();render();
+}
+
+const F=['company','link','asked','first','second','decision','travel','mail'];
+function openDlg(id){
+  editId=id;
+  const r=data.find(x=>x.id===id)||{asked:'Oui',decision:'En attente',first:today()};
+  $('dt').textContent=id?'Modifier la demande':'Nouvelle demande';
+  F.forEach(k=>$('f-'+k).value=r[k]||'');
+  $('dlg').showModal();
+}
+$('add').onclick=()=>openDlg(null);
+$('cancel').onclick=()=>$('dlg').close();
+$('save').onclick=()=>{
+  const o={};F.forEach(k=>o[k]=$('f-'+k).value.trim());
+  if(!o.company){$('f-company').focus();return}
+  if(editId){Object.assign(data.find(x=>x.id===editId),o);flashId=editId}
+  else{const id='s'+Date.now();data.unshift({id,...o});flashId=id}
+  save();render();$('dlg').close();
+};
+$('rows').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b||locked)return;
+  const id=b.dataset.id,a=b.dataset.a;
+  if(a==='edit')openDlg(id);
+  else if(a==='rel'){data.find(x=>x.id===id).second=today();flashId=id;save();render()}
+  else if(a==='del'){
+    if(b.dataset.s){b.closest('tr').classList.add('out');setTimeout(()=>{data=data.filter(x=>x.id!==id);save();render()},RM?0:220)}
+    else{b.dataset.s=1;b.textContent='Sûr ?';setTimeout(()=>{b.dataset.s='';b.textContent='Supprimer'},3000)}
+  }
+});
+$('rows').addEventListener('change',e=>{
+  if(locked||e.target.dataset.a!=='dec')return;
+  data.find(x=>x.id===e.target.dataset.id).decision=e.target.value;flashId=e.target.dataset.id;save();render();
+});
+$('q').oninput=render;$('fd').onchange=render;
+
+$('lock').onclick=()=>{
+  if(!locked){try{localStorage.removeItem(GK)}catch(e){}locked=true;applyLock();return}
+  const c=conn()||{};
+  $('gr').value=c.repo||guessRepo();$('gt').value='';$('pe').textContent='';$('pdlg').showModal();
+};
+$('pcancel').onclick=()=>$('pdlg').close();
+$('pok').onclick=async()=>{
+  const k=$('gt').value.trim(),repo=$('gr').value.trim();
+  if(!/^[\w.-]+\/[\w.-]+$/.test(repo)){$('pe').textContent='Indique le dépôt sous la forme utilisateur/depot.';return}
+  if(!k){$('pe').textContent='Colle ton token GitHub.';return}
+  $('pe').textContent='Vérification…';
+  try{
+    const r=await fetch('https://api.github.com/repos/'+repo,{headers:{Authorization:'Bearer '+k}});
+    if(!r.ok){$('pe').textContent=r.status===401?'Token refusé par GitHub.':'Dépôt introuvable ou token sans accès à ce dépôt.';return}
+    const j=await r.json();
+    if(j.permissions&&!j.permissions.push){$('pe').textContent='Ce token ne peut pas écrire dans ce dépôt (Contents : Read and write).';return}
+  }catch(e){$('pe').textContent='Connexion impossible.';return}
+  try{localStorage.setItem(GK,JSON.stringify({t:k,repo}))}catch(e){}
+  locked=false;$('pdlg').close();
+  let draft=null;try{draft=JSON.parse(localStorage.getItem(DK))}catch(e){}
+  if(Array.isArray(draft)){data=draft;dirty=true}
+  applyLock();
+};
+const b64=s=>btoa(unescape(encodeURIComponent(s)));
+$('publish').onclick=async()=>{
+  const c=conn();if(!c)return;
+  const u='https://api.github.com/repos/'+c.repo+'/contents/stages.json',H={Authorization:'Bearer '+c.t,Accept:'application/vnd.github+json'};
+  $('publish').disabled=true;
+  try{
+    const g=await fetch(u,{headers:H});
+    if(!g.ok&&g.status!==404)throw g.status;
+    const sha=g.ok?(await g.json()).sha:undefined;
+    const r=await fetch(u,{method:'PUT',headers:H,body:JSON.stringify({message:'Mise à jour des demandes de stage',content:b64(JSON.stringify(data,null,2)),sha})});
+    if(!r.ok)throw r.status;
+    dirty=false;try{localStorage.removeItem(DK)}catch(e){}
+    showPub();toast('Publié sur GitHub. Le site se met à jour dans environ une minute.');
+  }catch(e){toast(e===401||e===403?'GitHub a refusé le token. Reconnecte-toi.':'Publication impossible (code '+e+').',true)}
+  $('publish').disabled=false;
+};
+$('revert').onclick=async()=>{try{localStorage.removeItem(DK)}catch(e){}dirty=false;firstRender=true;data=await fetchOnline();applyLock()};
+
+function dl(name,txt,type){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type}));a.download=name;a.click()}
+$('json').onclick=()=>dl('stages.json',JSON.stringify(data,null,2),'application/json');
+$('csv').onclick=()=>{
+  const h=['Entreprise','Lien','Demande','1er envoi','2nd envoi','Décision','Trajet','Mail'];
+  const rows=data.map(r=>[r.company,r.link,r.asked,r.first,r.second,r.decision,r.travel,r.mail].map(v=>'"'+String(v||'').replace(/"/g,'""')+'"').join(';'));
+  dl('stages.csv','\ufeff'+[h.join(';'),...rows].join('\n'),'text/csv');
+};
+$('imp').onclick=()=>$('file').click();
+$('file').onchange=e=>{
+  const f=e.target.files[0];if(!f)return;
+  const rd=new FileReader();
+  rd.onload=()=>{try{
+    const d=JSON.parse(rd.result);
+    if(Array.isArray(d)){data=d.map((r,i)=>({id:'s'+Date.now()+i,...r}));firstRender=true;save();render()}
+  }catch(x){}};
+  rd.readAsText(f);e.target.value='';
+};
+init();
+</script>
+</body>
+</html>
