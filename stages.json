@@ -1,12 +1,112 @@
 [
-  {"company":"Orange","link":"https://www.hellowork.com/fr-fr/stage/metier_technicien-support-informatique-ville_pau-64000.html?utm_source=chatgpt.com","asked":"Non","first":"","second":"","decision":"En attente","travel":"3 min","mail":""},
-  {"company":"Groupe Electra","link":"https://groupe-electra.fr/","asked":"Oui","first":"2026-11-25","second":"","decision":"En attente","travel":"3 min","mail":"mdubarbie@groupe-electra.fr"},
-  {"company":"PC Protech Informatique","link":"https://pc-protech.fr/maintenance-informatique-pau/","asked":"Oui","first":"2026-11-25","second":"","decision":"En attente","travel":"3 min","mail":"contact@pc-protech.fr"},
-  {"company":"P.i Bureautique","link":"https://www.pibureautique.fr/contactez-nous","asked":"Oui","first":"2026-11-25","second":"","decision":"En attente","travel":"7 min","mail":"contact@pibureautique.fr"},
-  {"company":"Infodirect SARL","link":"https://www.infodirect.fr/","asked":"Oui","first":"2026-11-25","second":"","decision":"En attente","travel":"9 min","mail":"contact@infodirect.fr"},
-  {"company":"M D Service","link":"https://www.mdservice.fr/?utm_source=gmb","asked":"Oui","first":"2026-11-25","second":"","decision":"En attente","travel":"9 min","mail":"adv@mdservice.fr"},
-  {"company":"Actuel Buro","link":"https://www.actuelburo.fr/","asked":"Oui","first":"2026-11-25","second":"","decision":"Refus","travel":"3 min","mail":"recrutement@actuelburo.fr"},
-  {"company":"Cybertek Pau","link":"https://www.cybertek.fr/magasin/cybertek-pau?utm_source=chatgpt.com","asked":"Oui","first":"2026-11-25","second":"","decision":"En attente","travel":"10 min","mail":"pau@cybertek.fr"},
-  {"company":"AiPP64","link":"https://www.aipp64.fr/","asked":"Oui","first":"2026-11-26","second":"","decision":"En attente","travel":"4 min","mail":"contact@aipp64.com"},
-  {"company":"adista / inherent","link":"https://inherent.fr/agences/agence-adista-pau/?utm_source=gmb","asked":"Oui","first":"2026-11-26","second":"","decision":"En attente","travel":"4 min","mail":"contact@adista.fr"}
+  {
+    "id": "s0",
+    "company": "Orange",
+    "link": "https://www.hellowork.com/fr-fr/stage/metier_technicien-support-informatique-ville_pau-64000.html?utm_source=chatgpt.com",
+    "asked": "Non",
+    "first": "",
+    "second": "",
+    "decision": "En attente",
+    "travel": "3 min",
+    "mail": ""
+  },
+  {
+    "id": "s1",
+    "company": "Groupe Electra",
+    "link": "https://groupe-electra.fr/",
+    "asked": "Oui",
+    "first": "2026-11-25",
+    "second": "",
+    "decision": "En attente",
+    "travel": "3 min",
+    "mail": "mdubarbie@groupe-electra.fr"
+  },
+  {
+    "id": "s2",
+    "company": "PC Protech Informatique",
+    "link": "https://pc-protech.fr/maintenance-informatique-pau/",
+    "asked": "Oui",
+    "first": "2026-11-25",
+    "second": "",
+    "decision": "En attente",
+    "travel": "3 min",
+    "mail": "contact@pc-protech.fr"
+  },
+  {
+    "id": "s3",
+    "company": "P.i Bureautique",
+    "link": "https://www.pibureautique.fr/contactez-nous",
+    "asked": "Oui",
+    "first": "2026-11-25",
+    "second": "",
+    "decision": "En attente",
+    "travel": "7 min",
+    "mail": "contact@pibureautique.fr"
+  },
+  {
+    "id": "s4",
+    "company": "Infodirect SARL",
+    "link": "https://www.infodirect.fr/",
+    "asked": "Oui",
+    "first": "2026-11-25",
+    "second": "",
+    "decision": "En attente",
+    "travel": "9 min",
+    "mail": "contact@infodirect.fr"
+  },
+  {
+    "id": "s5",
+    "company": "M D Service",
+    "link": "https://www.mdservice.fr/?utm_source=gmb",
+    "asked": "Oui",
+    "first": "2026-11-25",
+    "second": "",
+    "decision": "En attente",
+    "travel": "9 min",
+    "mail": "adv@mdservice.fr"
+  },
+  {
+    "id": "s6",
+    "company": "Actuel Buro",
+    "link": "https://www.actuelburo.fr/",
+    "asked": "Oui",
+    "first": "2026-11-25",
+    "second": "",
+    "decision": "Refus",
+    "travel": "3 min",
+    "mail": "recrutement@actuelburo.fr"
+  },
+  {
+    "id": "s7",
+    "company": "Cybertek Pau",
+    "link": "https://www.cybertek.fr/magasin/cybertek-pau?utm_source=chatgpt.com",
+    "asked": "Oui",
+    "first": "2026-11-25",
+    "second": "",
+    "decision": "En attente",
+    "travel": "10 min",
+    "mail": "pau@cybertek.fr"
+  },
+  {
+    "id": "s8",
+    "company": "AiPP64",
+    "link": "https://www.aipp64.fr/",
+    "asked": "Oui",
+    "first": "2026-11-26",
+    "second": "",
+    "decision": "Refus",
+    "travel": "4 min",
+    "mail": "contact@aipp64.com"
+  },
+  {
+    "id": "s9",
+    "company": "adista / inherent",
+    "link": "https://inherent.fr/agences/agence-adista-pau/?utm_source=gmb",
+    "asked": "Oui",
+    "first": "2026-11-26",
+    "second": "",
+    "decision": "En attente",
+    "travel": "4 min",
+    "mail": "contact@adista.fr"
+  }
 ]
